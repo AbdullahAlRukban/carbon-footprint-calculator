@@ -1,0 +1,12 @@
+body { font-family: Georgia, "Times New Roman", serif; }
+.page-title { display:inline-block; border:2px solid #6c6fb5; padding:.2rem .8rem; font-weight:700; }
+.calc-btn { background:#0d6efd; color:#fff; padding:.6rem 1.6rem; border-radius:.4rem; text-decoration:none; display:inline-block; }
+.calc-btn:hover { background:#0a58ca; color:#fff; }
+.tabs-wrap { border:2px solid #5fb3e6; padding:.4rem .6rem; }
+.tabs-wrap .nav-link { color:#8a8fb0; border:0; }
+.tabs-wrap .nav-link.active { color:#222; font-weight:700; background:none; }
+.btn-green, .bg-green { background:#2e7d4f; color:#fff; border-color:#2e7d4f; }
+.btn-green:hover { background:#256640; color:#fff; }
+.form-card { max-width:420px; border:2px solid #5fb3e6; padding:.6rem; }
+.form-card .card-header { text-align:center; }
+.form-card .card-footer { background:none; text-align:center; border:1px solid #e8907a; }
